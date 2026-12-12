@@ -1153,13 +1153,35 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching
 
-Azurill
-Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Ivysaur @ Sitrus Berry
+Level: 35
+Calm Nature
+Ability: Overgrow
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Poison Powder
+- Giga Drain
+- Sludge Bomb
+- Protect
 
-Azurill
-Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Quilava @ Metronome
+Level: 35
+Modest Nature
+Ability: Blaze
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Flame Charge
+- Swift
+- Extrasensory
+- Will O Wisp
+
+Marshtomp @ Soft Sand
+Level: 35
+Serious Nature
+Ability: Torrent
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Rock Smash
+- Amnesia
+- Mud Shot
+- Water Pulse
 
 === TRAINER_AUSTINA ===
 Name: AUSTINA
@@ -1264,13 +1286,35 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching
 
-Zigzagoon
-Level: 13
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-- Sand Attack
-- Headbutt
-- Tail Whip
-- Surf
+Charmeleon @ Heat Rock
+Level: 35
+Modest Nature
+Ability: Solar Power
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Sunny Day
+- Flamethrower
+- Dragon Breath
+- Swift
+
+Numel @ Charcoal
+Level: 35
+Bashful Nature
+Ability: Simple
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Sunny Day
+- Earth Power
+- Incinerate
+- Curse
+
+Magmar @ Sitrus Berry
+Level: 35
+Serious Nature
+Ability: Flame Body
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Sunny Day
+- Fire Punch
+- Confuse Ray
+- Clear Smog
 
 === TRAINER_SIMON ===
 Name: SIMON
@@ -5158,7 +5202,7 @@ Hariyama @ Sitrus Berry
 Level: 28
 Adamant Nature
 Ability: Guts
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Belly Drum
 - Arm Thrust
 - Knock Off
@@ -5168,7 +5212,7 @@ Breloom @ Shell Bell
 Level: 28
 Adamant Nature
 Ability: Technician
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Spore
 - Mach Punch
 - Headbutt
@@ -5188,7 +5232,7 @@ Heracross @ Coba Berry
 Level: 28
 Adamant Nature
 Ability: Moxie
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Night Slash
 - Flail
 - Brick Break
@@ -9931,13 +9975,65 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching
 
-Wingull
-Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Croconaw @ Sitrus Berry
+Level: 35
+Adamant Nature
+Ability: Sheer Force
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Slash
+- Crunch
+- Ice Fang
+- Flip Turn
 
-Machop
-Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Pelipper @ Sea Incense
+Level: 35
+Bold Nature
+Ability: Drizzle
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Air Slash
+- Tailwind
+- Water Pulse
+- Icy Wind
+
+Machoke @ Assault Vest
+Level: 35
+Adamant Nature
+Ability: No Guard
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Mega Kick
+- Rock Slide
+- Submission
+- Knock Off
+
+Primeape @ Blunder Policy
+Level: 35
+Adamant Nature
+Ability: Vital Spirit
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Retaliate
+- Cross Chop
+- Assurance
+- Bulk Up
+
+Prinplup @ Damp Rock
+Level: 35
+Modest Nature
+Ability: Competitive
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Brine
+- Charm
+- Rain Dance
+- Grass Knot
+
+Staravia @ Wacan Berry
+Level: 35
+Jolly Nature
+Ability: Intimidate
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Take Down
+- Aerial Ace
+- Whirlwind
+- Double Team
 
 === TRAINER_EDMOND ===
 Name: EDMOND
@@ -9948,9 +10044,65 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching
 
-Wingull
-Level: 13
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wartortle @ Mystic Water
+Level: 35
+Serious Nature
+Ability: Rain Dish
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Shell Smash
+- Aqua Tail
+- Rain Dance
+- Bite
+
+Pidgeotto @ Rocky Helmet
+Level: 35
+Jolly Nature
+Ability: Big Pecks
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brave Bird
+- Quick Attack
+- Sand Attack
+- U-Turn
+
+Murkrow @ Sitrus Berry
+Level: 35
+Jolly Nature
+Ability: Prankster
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Confuse Ray
+- Drill Peck
+- Foul Play
+- Thunder Wave
+
+Grumpig @ Petaya Berry
+Level: 35
+Calm Nature
+Ability: Gluttony
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Rest
+- Snore
+- Power Gem
+- Extrasensory
+
+Tentacruel @ Black Sludge
+Level: 35
+Calm Nature
+Ability: Clear Body
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Acid Armor
+- Hex
+- Bubble Beam
+- Venoshock
+
+Haunter @ Sticky Barb
+Level: 35
+Modest Nature
+Ability: Levitate
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Hex
+- Clear Smog
+- Confuse Ray
+- Dark Pulse
 
 === TRAINER_ERNEST_1 ===
 Name: ERNEST
@@ -14721,9 +14873,35 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching
 
-Marill
-Level: 13
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Jumpluff @ Big Root
+Level: 35
+Bashful Nature
+Ability: Chlorophyll
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Sleep Powder
+- Mega Drain
+- Cotton Guard
+- Acrobatics
+
+Bayleef @ Protective Pads
+Level: 35
+Serious Nature
+Ability: Leaf Guard
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Synthesis
+- Leech Seed
+- Magical Leaf
+- Body Slam
+
+Roselia @ Occa Berry
+Level: 35
+Modest Nature
+Ability: Leaf Guard
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Synthesis
+- Giga Drain
+- Stun Spore
+- Extrasensory
 
 === TRAINER_CHANDLER ===
 Name: CHANDLER
@@ -14734,13 +14912,35 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching
 
-Tentacool
-Level: 12
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pachirisu @ Focus Band
+Level: 35
+Timid Nature
+Ability: Volt Absorb
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Nuzzle
+- Electro Ball
+- Fake Tears
+- Thief
 
-Tentacool
-Level: 12
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Delcatty @ Silk Scarf
+Level: 35
+Jolly Nature
+Ability: Normalize
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Play Rough
+- Fake Out
+- Attract
+- Cosmic Power
+
+Nidorina @ Wide Lens
+Level: 35
+Modest Nature
+Ability: Hustle
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Double Kick
+- Poison Fang
+- Facade
+- Aerial Ace
 
 === TRAINER_KALEB ===
 Name: KALEB
