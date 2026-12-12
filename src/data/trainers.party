@@ -502,9 +502,42 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching
 
-Carvanha
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Arbok @ Muscle Band
+Level: 37
+Adamant Nature
+Ability: Intimidate
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Thunder Fang
+- Fire Fang
+- Ice Fang
+- Crunch
+
+Weezing @ Quick Claw
+Level: 37
+Impish Nature
+Ability: Neutralizing Gas
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Self Destruct
+
+Sneasel @ Sitrus Berry
+Level: 37
+Jolly Nature
+Ability: Pickpocket
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Metal Claw
+- Hone Claws
+- Icicle Crash
+- Fling
+
+Sharpedo @ Scope Lens
+Level: 37
+Adamant Nature
+Ability: Rough Skin
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Protect
+- Crunch
+- Liquidation
+- Slash
 
 === TRAINER_GRUNT_MUSEUM_2 ===
 Name: GRUNT
@@ -515,13 +548,35 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching
 
-Zubat
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Banette @ Razor Fang
+Level: 37
+Adamant Nature
+Ability: Cursed Body
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Will O Wisp
+- Shadow Sneak
+- Knock Off
+- Confuse Ray
 
-Carvanha
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Chimecho @ Wise Glasses
+Level: 37
+Modest Nature
+Ability: Levitate
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Uproar
+- Extrasensory
+- Yawn
+- Dazzling Gleam
+
+Floatzel @ Leftovers
+Level: 37
+Jolly Nature
+Ability: Water Veil
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Double Hit
+- Aqua Jet
+- Aqua Ring
+- Fury Cutter
 
 === TRAINER_GRUNT_SPACE_CENTER_1 ===
 Name: GRUNT
